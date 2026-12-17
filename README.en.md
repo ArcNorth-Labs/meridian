@@ -1,14 +1,23 @@
-# Meridian
+<h1 align="center">
+  <img src="docs/assets/meridian-wordmark.png" alt="Meridian" width="100%">
+</h1>
 
-[简体中文](README.md) · **English**
+<p align="center"><strong>Compare global indices, backtest strategies, and track paper trades on macOS.</strong></p>
 
-Meridian is a macOS app for studying stock market indices. Compare up to six indices on one chart, see how long a market took to recover from a drawdown, or take a strategy from a historical backtest into a paper trading account and review its signals and trades day by day.
+<p align="center">
+  <a href="README.md">简体中文</a> · <strong>English</strong> &nbsp;│&nbsp;
+  <a href="#run-the-desktop-app">Quick start</a> · <a href="docs/guide.md">User guide (中文)</a> · <a href="docs/assets/meridian-logo.png">Logo</a>
+</p>
 
-The desktop interface uses SwiftUI. Python fetches market data and runs the strategies. Meridian stores prices, backtest reports, and paper trading accounts locally in SQLite.
+Which market fell the furthest? Which recovered first? Meridian plots returns for up to six indices on one chart. Compare them on shared trading days, then inspect each market’s drawdown and see when it regained its previous peak.
+
+In Strategy Lab, load the settings from a backtest into a paper trading account. As new data arrives, review each closing signal, any simulated trade at the next available open, and the resulting position. Meridian stores market data, reports, and daily ledgers locally in SQLite.
 
 ## Can one day change the outcome of a whole month?
 
-The Nasdaq-100 gained **1.52%** in April 2025. Set the return for April 9 alone to zero and leave every other trading day unchanged, and the monthly return falls to **−9.38%**.
+![Cumulative Nasdaq-100 returns for April 2025. The blue line tracks the full month. The dark line omits the April 9 gain.](docs/assets/meridian-april.png)
+
+The Nasdaq-100 rose **12.02%** on April 9, 2025. The blue line tracks the full month and ends up **1.52%**. The dark line sets just that day’s return to zero and ends the month down **9.38%**.
 
 You can reproduce the experiment offline after cloning the repository. It uses only the Python 3 standard library.
 
