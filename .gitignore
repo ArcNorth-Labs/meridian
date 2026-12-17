@@ -1,0 +1,18 @@
+__pycache__/
+.venv/
+.cache/
+.DS_Store
+data/
+
+.build/
+dist/
+.swiftpm/
+
+# Local editor settings and environment files
+.codex/
+.env
+.env.*
+
+# Keep local market and strategy databases out of Git
+*.sqlite3
+*.sqlite3-*
