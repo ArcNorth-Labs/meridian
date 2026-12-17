@@ -15,7 +15,7 @@ In Strategy Lab, load the settings from a backtest into a paper trading account.
 
 ## Can one day change the outcome of a whole month?
 
-![Cumulative Nasdaq-100 returns for April 2025. The blue line tracks the full month. The dark line omits the April 9 gain.](docs/assets/meridian-april.png)
+![Cumulative Nasdaq-100 returns for April 2025. The lines diverge on April 9. Holding all month (blue) returned +1.52%. Missing that day (navy) returned −9.38%.](docs/assets/meridian-april.png)
 
 The Nasdaq-100 rose **12.02%** on April 9, 2025. The blue line tracks the full month and ends up **1.52%**. The dark line sets just that day’s return to zero and ends the month down **9.38%**.
 
@@ -83,3 +83,7 @@ swift test
 The tests run offline. If the local market database is missing, Swift skips the test that queries historical daily prices.
 
 See the [Meridian user guide (in Chinese)](docs/guide.md) for detailed instructions, metric formulas, differences between data sources, and troubleshooting.
+
+---
+
+[One day.](docs/assets/meridian-april.png) by [@tedgamer-hub](https://github.com/tedgamer-hub) and [@codex](https://github.com/codex).

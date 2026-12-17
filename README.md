@@ -15,7 +15,7 @@
 
 ## 一天能改变整个月的结果吗？
 
-![纳斯达克 100 在 2025 年 4 月的累计收益对比。蓝线全月持有，深色线将 4 月 9 日的收益设为零。](docs/assets/meridian-april.png)
+![纳斯达克 100 在 2025 年 4 月的累计收益。两条曲线在 4 月 9 日分开，蓝线全月持有，收于 +1.52%，深色线跳过当日涨幅，收于 −9.38%。](docs/assets/meridian-april.png)
 
 2025 年 4 月 9 日，纳斯达克 100 单日上涨 **12.02%**。蓝线记录全月持有的结果，月底上涨 **1.52%**。深色线只把这一天的收益设为零，其余交易日保持原样，月底下跌 **9.38%**。
 
@@ -81,3 +81,7 @@ swift test
 测试不需要在线下载行情。缺少本地行情库时，Swift 会跳过依赖真实日线的查询测试。
 
 更多操作、指标公式、数据源差异和故障排查见 [Meridian 使用手册](docs/guide.md)。
+
+---
+
+[《One day.》](docs/assets/meridian-april.png) 由 [@tedgamer-hub](https://github.com/tedgamer-hub) 与 [@codex](https://github.com/codex) 共同制作。
